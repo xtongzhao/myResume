@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品经理（AI方向）求职个人展示页</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📱</text></svg>">
+</head>
+<body>
+    <!-- 毛玻璃导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">PM.AI</div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">首页</a></li>
+                <li><a href="#resume" class="nav-link">简历</a></li>
+                <li><a href="#internship" class="nav-link">实习</a></li>
+                <li><a href="#ai-skills" class="nav-link">AI能力</a></li>
+                <li><a href="#projects" class="nav-link">项目</a></li>
+                <li><a href="#awards" class="nav-link">奖项</a></li>
+                <li><a href="#contact" class="nav-link">联系我</a></li>
+            </ul>
+            <button class="nav-button">
+                <i class="fas fa-download"></i> 下载简历
+            </button>
+            <button class="nav-toggle" aria-label="菜单">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="content">
+        <!-- Hero 区 -->
+        <section id="hero" class="hero section">
+            <div class="container">
+                <h1 class="hero-title title-gradient">张明</h1>
+                <p class="hero-subtitle">产品经理｜求职中</p>
+                <div class="hero-tags">
+                    <span class="tag float-animation">AI 产品经理</span>
+                    <span class="tag float-animation" style="animation-delay: 0.5s">大模型应用产品</span>
+                    <span class="tag float-animation" style="animation-delay: 1s">智能助手产品</span>
+                </div>
+                <p class="hero-description">
+                    具备大模型全链路产品思维，<br>
+                    熟练掌握 Prompt、RAG、Agent、微调等技术落地能力，<br>
+                    擅长从需求→设计→推进→数据复盘的完整产品流程。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#resume" class="button button-gradient-blue hover-scale">
+                        <i class="fas fa-file-alt"></i> 下载完整简历
+                    </a>
+                    <a href="#contact" class="button button-purple hover-scale">
+                        <i class="fas fa-envelope"></i> 联系我
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 简历概览 -->
+        <section id="resume" class="resume section">
+            <div class="container">
+                <h2 class="section-title title-blue">个人简历 · 核心信息</h2>
+                <div class="card resume-card card-border-blue hover-glow hover-scale">
+                    <div class="resume-grid">
+                        <div class="resume-column">
+                            <h3 class="resume-column-title">基本信息</h3>
+                            <ul class="resume-list">
+                                <li><strong>姓名：</strong>张明</li>
+                                <li><strong>电话：</strong>+86 138 0013 8000</li>
+                                <li><strong>邮箱：</strong>zhangming@example.com</li>
+                                <li><strong>微信：</strong>zhangming_ai</li>
+                                <li><strong>学校/学历：</strong>清华大学 / 硕士</li>
+                            </ul>
+                        </div>
+                        <div class="resume-column">
+                            <h3 class="resume-column-title">求职意向</h3>
+                            <ul class="resume-list">
+                                <li><strong>岗位：</strong>产品经理（AI/大模型方向）</li>
+                                <li><strong>城市：</strong>北京、上海、深圳</li>
+                                <li><strong>可到岗时间：</strong>随时</li>
+                            </ul>
+                        </div>
+                        <div class="resume-column">
+                            <h3 class="resume-column-title">核心优势</h3>
+                            <ol class="resume-list numbered">
+                                <li>懂大模型技术：Prompt / RAG / Agent / 微调</li>
+                                <li>有产品落地经验：需求、原型、PRD、项目推进</li>
+                                <li>数据驱动，逻辑清晰，用户体验敏感</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="link-button">
+                            <i class="fas fa-external-link-alt"></i> 查看完整简历 PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 实习经历 -->
+        <section id="internship" class="internship section">
+            <div class="container">
+                <h2 class="section-title title-orange">实习经历</h2>
+                <div class="cards-container">
+                    <div class="card internship-card card-border-orange card-bg-orange hover-scale">
+                        <div class="internship-header">
+                            <h3 class="internship-company">字节跳动 · AI Lab</h3>
+                            <span class="internship-tag">产品经理实习生</span>
+                        </div>
+                        <p class="internship-period">2023.06 - 2023.12 · 6个月</p>
+                        <div class="internship-content">
+                            <h4>工作内容：</h4>
+                            <ul>
+                                <li>参与 AI 产品需求调研、用户痛点分析</li>
+                                <li>协助完成 PRD 撰写、原型设计、功能梳理</li>
+                                <li>负责大模型交互话术优化（Prompt 工程）</li>
+                                <li>跟进研发、测试、上线全流程，推动功能落地</li>
+                            </ul>
+                            <h4>成果：</h4>
+                            <ul>
+                                <li>上线智能助手功能，用户满意度提升 35%</li>
+                                <li>优化 Prompt 话术，回答准确率提升 28%</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card internship-card card-border-orange card-bg-orange hover-scale">
+                        <div class="internship-header">
+                            <h3 class="internship-company">腾讯 · 微信事业群</h3>
+                            <span class="internship-tag">产品助理</span>
+                        </div>
+                        <p class="internship-period">2022.07 - 2022.10 · 3个月</p>
+                        <div class="internship-content">
+                            <h4>工作内容：</h4>
+                            <ul>
+                                <li>需求文档整理、业务流程梳理</li>
+                                <li>协助进行用户反馈收集与数据分析</li>
+                                <li>参与产品迭代规划与功能排期</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI 产品能力 -->
+        <section id="ai-skills" class="ai-skills section">
+            <div class="container">
+                <h2 class="section-title title-purple">AI 产品能力</h2>
+                <div class="cards-container">
+                    <div class="card skill-card card-border-purple hover-scale float-animation">
+                        <div class="skill-icon">🧠</div>
+                        <h3 class="skill-title">Prompt 工程</h3>
+                        <ul class="skill-list">
+                            <li>大模型对话交互设计</li>
+                            <li>角色设定、指令优化、上下文管理</li>
+                            <li>提升回答准确率、稳定性、用户体验</li>
+                        </ul>
+                    </div>
+                    <div class="card skill-card card-border-purple hover-scale float-animation" style="animation-delay: 0.5s">
+                        <div class="skill-icon">📚</div>
+                        <h3 class="skill-title">RAG 应用</h3>
+                        <ul class="skill-list">
+                            <li>企业/垂直领域知识库产品设计</li>
+                            <li>文档解析、检索增强、问答系统</li>
+                            <li>解决大模型“幻觉”与信息滞后问题</li>
+                        </ul>
+                    </div>
+                    <div class="card skill-card card-border-purple hover-scale float-animation" style="animation-delay: 1s">
+                        <div class="skill-icon">🔧</div>
+                        <h3 class="skill-title">大模型微调</h3>
+                        <ul class="skill-list">
+                            <li>理解微调场景、数据准备、效果评估</li>
+                            <li>垂直场景小模型优化思路</li>
+                            <li>能从产品视角提出微调目标与方案</li>
+                        </ul>
+                    </div>
+                    <div class="card skill-card card-border-purple hover-scale float-animation" style="animation-delay: 1.5s">
+                        <div class="skill-icon">🤖</div>
+                        <h3 class="skill-title">Agent 智能体</h3>
+                        <ul class="skill-list">
+                            <li>多步骤任务拆解、工具调用设计</li>
+                            <li>规划、反思、执行流程设计</li>
+                            <li>落地个人助手/自动化任务类产品</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 项目展示 -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title title-green">项目展示</h2>
+                <div class="cards-container">
+                    <div class="card project-card card-border-green hover-scale">
+                        <h3 class="project-name">智能客服AI助手</h3>
+                        <p class="project-role">产品经理 · 2023.09 - 2024.01</p>
+                        <div class="project-content">
+                            <p><strong>核心内容：</strong></p>
+                            <ul>
+                                <li>负责需求分析、用户调研、业务流程设计</li>
+                                <li>设计基于 RAG + Agent 的产品方案</li>
+                                <li>输出 PRD、原型、交互逻辑</li>
+                                <li>推动项目上线，达成用户满意度提升 40%</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card project-card card-border-green hover-scale">
+                        <h3 class="project-name">企业知识库系统</h3>
+                        <p class="project-role">产品负责人 · 2023.03 - 2023.08</p>
+                        <div class="project-content">
+                            <p><strong>核心内容：</strong></p>
+                            <ul>
+                                <li>梳理用户痛点，完成需求拆解</li>
+                                <li>优化界面交互与操作流程</li>
+                                <li>上线后留存率提升 25%，使用率提升 30%</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card project-card card-border-green hover-scale">
+                        <h3 class="project-name">大模型对话应用</h3>
+                        <p class="project-role">产品经理 · 2022.12 - 2023.02</p>
+                        <div class="project-content">
+                            <p><strong>核心内容：</strong></p>
+                            <ul>
+                                <li>设计 Prompt 体系与对话逻辑</li>
+                                <li>完成模型能力评估与产品落地</li>
+                                <li>输出完整产品方案与演示 Demo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 个人奖项 -->
+        <section id="awards" class="awards section">
+            <div class="container">
+                <h2 class="section-title title-red">获奖与荣誉</h2>
+                <div class="card awards-card card-border-red hover-scale">
+                    <ul class="awards-list">
+                        <li>
+                            <i class="fas fa-trophy award-icon"></i>
+                            <div>
+                                <strong>全国大学生AI产品设计大赛 · 一等奖</strong>
+                                <p>2023年 · 设计基于大模型的智能学习助手</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-award award-icon"></i>
+                            <div>
+                                <strong>国家奖学金</strong>
+                                <p>2022-2023学年 · 清华大学</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-medal award-icon"></i>
+                            <div>
+                                <strong>科技创新奖</strong>
+                                <p>2023年 · AI 产品创新方向</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-certificate award-icon"></i>
+                            <div>
+                                <strong>优秀学生干部</strong>
+                                <p>2022年 · 清华大学计算机系</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 底部联系区 -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title title-gradient">期待与您交流</h2>
+                <div class="card contact-card card-border-gradient hover-glow">
+                    <p class="contact-subtitle">求职岗位：产品经理（AI方向）<br>可随时面试 · 可随时到岗</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope contact-icon"></i>
+                            <div>
+                                <h3>邮箱</h3>
+                                <p>zhangming@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-weixin contact-icon"></i>
+                            <div>
+                                <h3>微信</h3>
+                                <p>zhangming_ai</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone contact-icon"></i>
+                            <div>
+                                <h3>电话</h3>
+                                <p>+86 138 0013 8000</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <a href="#" class="button button-gradient-blue hover-scale">
+                            <i class="fas fa-download"></i> 下载简历
+                        </a>
+                        <a href="mailto:zhangming@example.com" class="button button-purple hover-scale">
+                            <i class="fas fa-paper-plane"></i> 发送邮件
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 张明 · 产品经理（AI方向）求职展示页</p>
+            <p>设计风格：iOS 极简风 · 最后更新：2024年3月</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
